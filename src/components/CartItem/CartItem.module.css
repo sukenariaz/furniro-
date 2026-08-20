@@ -1,0 +1,135 @@
+.row {
+  display: grid;
+  grid-template-columns: 2.2fr 1fr 1fr 1fr 40px;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.product {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.product img {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  background: #f9f1e7;
+  border-radius: 8px;
+  padding: 8px;
+  flex-shrink: 0;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 500;
+  color: #000;
+}
+
+.variant {
+  display: flex;
+  gap: 12px;
+  margin-top: 6px;
+  font-size: 13px;
+  color: #9f9f9f;
+}
+
+.colorSwatch {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.colorSwatch i {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+  border: 1px solid #e5e5e5;
+}
+
+.price,
+.subtotal {
+  font-size: 16px;
+  color: #333;
+}
+
+.subtotal {
+  font-weight: 600;
+  color: #b88e2f;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  border: 1px solid #9f9f9f;
+  border-radius: 10px;
+  overflow: hidden;
+  width: fit-content;
+}
+
+.quantity button {
+  width: 34px;
+  height: 38px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.quantity span {
+  width: 34px;
+  text-align: center;
+  font-size: 15px;
+}
+
+.removeBtn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #9f9f9f;
+  justify-self: end;
+  transition: 0.3s;
+}
+
+.removeBtn:hover {
+  color: #d32f2f;
+}
+
+@media (max-width: 768px) {
+  .row {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    position: relative;
+    padding: 20px 36px 20px 0;
+  }
+
+  .price,
+  .quantity,
+  .subtotal {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .price::before,
+  .quantity::before,
+  .subtotal::before {
+    content: attr(data-label);
+    color: #9f9f9f;
+    font-size: 13px;
+  }
+
+  .quantity {
+    width: fit-content;
+  }
+
+  .removeBtn {
+    position: absolute;
+    top: 20px;
+    right: 0;
+  }
+}

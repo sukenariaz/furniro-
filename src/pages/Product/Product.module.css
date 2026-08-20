@@ -1,0 +1,4 @@
+.page {
+  min-height: 50vh;
+  padding-block: var(--space-3xl);
+}

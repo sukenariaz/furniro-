@@ -1,0 +1,84 @@
+.features {
+  width: 100%;
+  background: #FAF3EA;
+  padding: 100px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.card svg {
+  flex-shrink: 0;
+  color: #242424;
+}
+
+.card h3 {
+  font-size: 25px;
+  font-weight: 600;
+  color: #242424;
+  margin-bottom: 6px;
+}
+
+.card p {
+  font-size: 18px;
+  color: #898989;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+  }
+
+  .features {
+    padding: 80px 0;
+  }
+
+  .card h3 {
+    font-size: 22px;
+  }
+
+  .card p {
+    font-size: 16px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .card {
+    justify-content: center;
+    text-align: left;
+  }
+
+  .card svg {
+    width: 40px;
+    height: 40px;
+  }
+
+  .card h3 {
+    font-size: 20px;
+  }
+
+  .card p {
+    font-size: 15px;
+  }
+
+  .features {
+    padding: 60px 0;
+  }
+}

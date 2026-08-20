@@ -1,0 +1,10 @@
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.empty {
+  color: #9f9f9f;
+  padding: 40px 0;
+  text-align: center;
+}

@@ -1,0 +1,100 @@
+.wrap {
+  display: flex;
+  justify-content: center;
+  padding-block: 80px;
+}
+
+.card {
+  width: 100%;
+  max-width: 480px;
+  text-align: center;
+}
+
+.card h2 {
+  font-size: 28px;
+  color: #3a3a3a;
+  margin-bottom: 8px;
+}
+
+.email {
+  color: #898989;
+  font-size: 15px;
+  margin-bottom: 32px;
+}
+
+.muted {
+  color: #898989;
+  font-size: 14px;
+}
+
+.section {
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 32px;
+  text-align: left;
+}
+
+.section h3 {
+  font-size: 18px;
+  color: #3a3a3a;
+  margin-bottom: 10px;
+}
+
+.logoutBtn {
+  padding: 14px 40px;
+  background: #b88e2f;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.logoutBtn:hover {
+  background: #96731f;
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  padding: 14px 32px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.primaryBtn {
+  background: #b88e2f;
+  color: #fff;
+}
+
+.primaryBtn:hover {
+  background: #96731f;
+}
+
+.secondaryBtn {
+  border: 1px solid #b88e2f;
+  color: #b88e2f;
+}
+
+.secondaryBtn:hover {
+  background: #b88e2f;
+  color: #fff;
+}
+
+@media (max-width: 576px) {
+  .wrap {
+    padding-block: 50px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}

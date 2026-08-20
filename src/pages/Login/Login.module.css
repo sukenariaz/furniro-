@@ -1,0 +1,96 @@
+.wrap {
+  display: flex;
+  justify-content: center;
+  padding-block: 80px;
+}
+
+.form {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form h2 {
+  font-size: 28px;
+  color: #3a3a3a;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.field label {
+  display: block;
+  font-size: 16px;
+  font-weight: 500;
+  color: #000;
+  margin-bottom: 12px;
+}
+
+.field input {
+  width: 100%;
+  border: 1px solid #9f9f9f;
+  border-radius: 6px;
+  padding: 12px 20px;
+  font-size: 15px;
+  color: #333;
+  transition: 0.3s;
+}
+
+.field input:focus {
+  outline: none;
+  border-color: #b88e2f;
+}
+
+.field input::placeholder {
+  color: #bcbcbc;
+}
+
+.submitBtn {
+  padding: 14px 40px;
+  background: #b88e2f;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.submitBtn:hover {
+  background: #96731f;
+}
+
+.submitBtn:disabled {
+  background: #d3b978;
+  cursor: not-allowed;
+}
+
+.errorMsg {
+  margin: -8px 0 0;
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: #fdecea;
+  color: #b3261e;
+  font-size: 14px;
+  text-align: center;
+}
+
+.altAction {
+  text-align: center;
+  font-size: 14px;
+  color: #898989;
+}
+
+.altAction a {
+  color: #b88e2f;
+  font-weight: 600;
+}
+
+.altAction a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 576px) {
+  .wrap {
+    padding-block: 50px;
+  }
+}

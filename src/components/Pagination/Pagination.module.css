@@ -1,0 +1,44 @@
+.paginationSection {
+  width: 100%;
+  padding: 70px 0 85px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  min-width: 60px;
+  height: 60px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #F9F1E7;
+  color: #000;
+
+  font-size: 20px;
+  font-weight: 400;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #B88E2F;
+  color: #fff;
+}
+
+.active {
+  background: #B88E2F;
+  color: #fff;
+}
+
+.next {
+  min-width: 98px;
+  padding: 0 24px;
+}

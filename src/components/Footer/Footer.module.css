@@ -1,0 +1,105 @@
+.footer {
+  background-color: var(--color-bg);
+  border-top: 1px solid var(--color-border);
+  margin-top: var(--space-4xl);
+}
+
+.top {
+  display: grid;
+  gap: var(--space-2xl);
+  grid-template-columns: 1fr;
+  padding-block: var(--space-3xl);
+}
+
+.brandCol address {
+  margin-top: var(--space-md);
+  font-style: normal;
+  color: var(--color-text-secondary);
+  font-size: var(--fs-sm);
+  line-height: 1.7;
+}
+
+.logo {
+  font-family: var(--font-primary);
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-bold);
+  color: var(--color-text-primary);
+}
+
+.col h4 {
+  font-size: var(--fs-base);
+  margin-bottom: var(--space-md);
+  color: var(--color-text-primary);
+}
+
+.col ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.col a {
+  color: var(--color-text-secondary);
+  font-size: var(--fs-sm);
+  transition: color var(--transition-fast);
+}
+
+.col a:hover {
+  color: var(--color-text-primary);
+}
+
+.newsletterForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.newsletterForm input {
+  border: none;
+  border-bottom: 1px solid var(--color-text-primary);
+  padding-block: var(--space-xs);
+  background: transparent;
+  font-size: var(--fs-sm);
+}
+
+.newsletterForm input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.newsletterForm button {
+  align-self: flex-start;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  border-bottom: 1px solid var(--color-text-primary);
+  padding-bottom: 2px;
+  transition: opacity var(--transition-fast);
+}
+
+.newsletterForm button:hover {
+  opacity: 0.65;
+}
+
+.bottom {
+  border-top: 1px solid var(--color-border);
+}
+
+.bottomInner {
+  padding-block: var(--space-md);
+}
+
+.bottomInner p {
+  color: var(--color-text-secondary);
+  font-size: var(--fs-sm);
+}
+
+@media (min-width: 576px) {
+  .top {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .top {
+    grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+  }
+}

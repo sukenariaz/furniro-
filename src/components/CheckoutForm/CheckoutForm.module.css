@@ -1,0 +1,73 @@
+.wrapper {
+  background: #f9f1e7;
+  border-radius: 10px;
+  padding: 32px;
+}
+
+.payment {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.methodLabel {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #000;
+  cursor: pointer;
+}
+
+.methodLabel input {
+  accent-color: #b88e2f;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.methodDescription {
+  margin-top: 10px;
+  margin-left: 28px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #9f9f9f;
+}
+
+.policy {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #9f9f9f;
+  margin-bottom: 24px;
+}
+
+.placeOrderBtn {
+  display: block;
+  width: fit-content;
+  margin: 0 auto;
+  padding: 14px 60px;
+  border: 1px solid #000;
+  border-radius: 30px;
+  background: transparent;
+  font-size: 16px;
+  color: #000;
+  transition: 0.3s;
+}
+
+.placeOrderBtn:hover {
+  background: #b88e2f;
+  border-color: #b88e2f;
+  color: #fff;
+}
+
+@media (max-width: 576px) {
+  .wrapper {
+    padding: 24px;
+  }
+
+  .placeOrderBtn {
+    width: 100%;
+  }
+}

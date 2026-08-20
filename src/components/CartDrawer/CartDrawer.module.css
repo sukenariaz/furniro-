@@ -1,0 +1,165 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 300;
+}
+
+.drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 380px;
+  max-width: 100%;
+  background: #fff;
+  z-index: 301;
+  display: flex;
+  flex-direction: column;
+  box-shadow: -8px 0 24px rgba(0, 0, 0, 0.12);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.header h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+}
+
+.closeBtn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+.closeBtn:hover {
+  color: #b88e2f;
+}
+
+.items {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.empty {
+  color: #9f9f9f;
+  text-align: center;
+  padding: 40px 0;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.item img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  background: #f9f1e7;
+  border-radius: 8px;
+  padding: 6px;
+  flex-shrink: 0;
+}
+
+.info {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 500;
+  color: #000;
+  margin-bottom: 6px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.qtyPrice {
+  font-size: 14px;
+  color: #9f9f9f;
+}
+
+.removeBtn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #9f9f9f;
+  flex-shrink: 0;
+  transition: 0.3s;
+}
+
+.removeBtn:hover {
+  color: #d32f2f;
+}
+
+.footer {
+  padding: 20px 24px 24px;
+  border-top: 1px solid #e5e5e5;
+}
+
+.subtotalRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  font-size: 15px;
+  color: #000;
+}
+
+.subtotalValue {
+  font-weight: 600;
+  color: #b88e2f;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.linkBtn {
+  flex: 1;
+  text-align: center;
+  padding: 10px 6px;
+  border: 1px solid #000;
+  border-radius: 30px;
+  font-size: 13px;
+  color: #000;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.linkBtn:hover {
+  background: #b88e2f;
+  border-color: #b88e2f;
+  color: #fff;
+}
+
+@media (max-width: 425px) {
+  .drawer {
+    width: 100%;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}

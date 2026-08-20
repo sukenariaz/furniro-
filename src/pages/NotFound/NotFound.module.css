@@ -1,0 +1,31 @@
+.page {
+  min-height: 50vh;
+  padding-block: var(--space-3xl);
+  text-align: center;
+}
+
+.page h1 {
+  font-size: 72px;
+  color: #b88e2f;
+  margin-bottom: 16px;
+}
+
+.page p {
+  color: var(--color-text-secondary);
+  margin-bottom: 24px;
+}
+
+.homeBtn {
+  display: inline-block;
+  padding: 14px 40px;
+  border: 1px solid #000;
+  border-radius: 30px;
+  color: #000;
+  transition: 0.3s;
+}
+
+.homeBtn:hover {
+  background: #b88e2f;
+  border-color: #b88e2f;
+  color: #fff;
+}
